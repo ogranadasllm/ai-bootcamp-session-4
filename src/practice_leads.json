@@ -1,0 +1,11 @@
+{
+  "practice_leads": [
+    {
+      "username": "lead1",
+      "email": "lead1@slalom.com",
+      "hashed_password": "$2b$12$.ZDFYHRomHbB4Og3RF2GR.17a/0E4TqIGWyoLdJIkEkDxxwbnj5a2",
+      "role": "practice_lead",
+      "practice_areas": ["Technology", "Strategy", "Operations"]
+    }
+  ]
+}
